@@ -1,4 +1,4 @@
-# Predictive Modelling and Optimization of Website Traffic
+# Predictive Modelling of Website Traffic
 
 This repository contains the reproducible code and final results for comparing Statistical (`ARIMA`, `SARIMA`, `HoltWinters`, `Prophet`), Machine Learning (`RF`, `XGB`), Deep Learning (`GRU`, `LSTM`), baseline (`Naive`, `SeasonalNaive`), and hybrid forecasting models across three website traffic domains: Wikipedia, Educational, and E-Commerce.
 
