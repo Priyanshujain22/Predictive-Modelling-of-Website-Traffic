@@ -1,0 +1,206 @@
+{
+  "ARIMA": {
+    "n_configs_searched": 24,
+    "best_config": {
+      "p": 2,
+      "d": 1,
+      "q": 2
+    },
+    "best_val_RMSE": 10186504.671572715,
+    "best_val_metrics": {
+      "RMSE": 10186504.671572715,
+      "MAE": 7793578.868119532,
+      "MAPE": 3.6857960262552885,
+      "R2": 0.7691257301370302
+    },
+    "reference_config": {
+      "p": 2,
+      "d": 1,
+      "q": 1
+    },
+    "reference_val_RMSE": 11516285.587221697,
+    "search_time_s": 18.53
+  },
+  "SARIMA": {
+    "n_configs_searched": 144,
+    "best_config": {
+      "p": 2,
+      "d": 0,
+      "q": 0,
+      "P": 0,
+      "D": 1,
+      "Q": 1,
+      "s": 7
+    },
+    "best_val_RMSE": 9045896.658519192,
+    "best_val_metrics": {
+      "RMSE": 9045896.658519192,
+      "MAE": 6877591.498319631,
+      "MAPE": 3.2883565523277016,
+      "R2": 0.8179341883231037
+    },
+    "reference_config": {
+      "p": 1,
+      "d": 1,
+      "q": 1,
+      "P": 0,
+      "D": 1,
+      "Q": 1,
+      "s": 7
+    },
+    "reference_val_RMSE": 9289323.094209373,
+    "search_time_s": 185.08
+  },
+  "HoltWinters": {
+    "n_configs_searched": 6,
+    "best_config": {
+      "trend": "add",
+      "damped_trend": true,
+      "seasonal": "add",
+      "seasonal_periods": 7
+    },
+    "best_val_RMSE": 11638753.115413442,
+    "best_val_metrics": {
+      "RMSE": 11638753.115413442,
+      "MAE": 8534397.849944003,
+      "MAPE": 3.9820570854549495,
+      "R2": 0.6986035938874402
+    },
+    "reference_config": {
+      "trend": "add",
+      "damped_trend": false,
+      "seasonal": "add",
+      "seasonal_periods": 7
+    },
+    "reference_val_RMSE": 11674215.254939158,
+    "search_time_s": 6.79
+  },
+  "Prophet": {
+    "n_configs_searched": 16,
+    "best_config": {
+      "changepoint_prior_scale": 0.5,
+      "seasonality_mode": "multiplicative",
+      "seasonality_prior_scale": 1,
+      "yearly_seasonality": false,
+      "weekly_seasonality": true
+    },
+    "best_val_RMSE": 19108518.37190821,
+    "best_val_metrics": {
+      "RMSE": 19108518.37190821,
+      "MAE": 15640020.71993954,
+      "MAPE": 7.851279360892518,
+      "R2": 0.18758265668548935
+    },
+    "reference_config": {
+      "changepoint_prior_scale": 0.5,
+      "seasonality_mode": "multiplicative",
+      "seasonality_prior_scale": 10.0,
+      "yearly_seasonality": false,
+      "weekly_seasonality": true
+    },
+    "reference_val_RMSE": 19111528.834110532,
+    "search_time_s": 65.18
+  },
+  "RF": {
+    "n_configs_searched": 144,
+    "best_config": {
+      "max_depth": 20,
+      "max_features": 1.0,
+      "min_samples_leaf": 1,
+      "min_samples_split": 10,
+      "n_estimators": 300
+    },
+    "best_val_RMSE": 23826428.50400907,
+    "best_val_metrics": {
+      "RMSE": 23826428.50400907,
+      "MAE": 15418046.419438839,
+      "MAPE": 6.739648418131172,
+      "R2": -0.09141238317549112
+    },
+    "reference_config": {
+      "n_estimators": 100,
+      "random_state": 42
+    },
+    "reference_val_RMSE": 24077405.217344243,
+    "search_time_s": 31.31
+  },
+  "XGB": {
+    "n_configs_searched": 108,
+    "best_config": {
+      "colsample_bytree": 0.8,
+      "learning_rate": 0.03,
+      "max_depth": 3,
+      "n_estimators": 300,
+      "subsample": 1.0,
+      "tree_method": "exact"
+    },
+    "best_val_RMSE": 24787139.696572077,
+    "best_val_metrics": {
+      "RMSE": 24787139.696572077,
+      "MAE": 16096310.725490198,
+      "MAPE": 7.036142095371051,
+      "R2": -0.2180245428690478
+    },
+    "reference_config": {
+      "n_estimators": 100,
+      "max_depth": 5,
+      "learning_rate": 0.05,
+      "tree_method": "exact",
+      "random_state": 42
+    },
+    "reference_val_RMSE": 26337787.164607566,
+    "search_time_s": 11.97
+  },
+  "GRU": {
+    "n_configs_searched": 24,
+    "best_config": {
+      "units": 32,
+      "lookback": 14,
+      "learning_rate": 0.01,
+      "epochs": 50,
+      "batch_size": 16
+    },
+    "best_val_RMSE": 9625232.875768047,
+    "best_val_metrics": {
+      "RMSE": 9625232.875768047,
+      "MAE": 7522698.240310078,
+      "MAPE": 3.5485299922304234,
+      "R2": 0.7932838489252834
+    },
+    "reference_config": {
+      "units": 32,
+      "lookback": 30,
+      "learning_rate": 0.01,
+      "epochs": 25,
+      "batch_size": 16
+    },
+    "reference_val_RMSE": 11597679.698469132,
+    "search_time_s": 223.4
+  },
+  "LSTM": {
+    "n_configs_searched": 24,
+    "best_config": {
+      "units": 32,
+      "lookback": 14,
+      "learning_rate": 0.01,
+      "epochs": 50,
+      "batch_size": 16
+    },
+    "best_val_RMSE": 9857366.329556227,
+    "best_val_metrics": {
+      "RMSE": 9857366.329556227,
+      "MAE": 7542613.348837209,
+      "MAPE": 3.508474105787696,
+      "R2": 0.7838002139579153
+    },
+    "reference_config": {
+      "units": 32,
+      "lookback": 30,
+      "learning_rate": 0.01,
+      "epochs": 25,
+      "batch_size": 16
+    },
+    "reference_val_RMSE": 10779174.570399161,
+    "search_time_s": 196.47
+  }
+}

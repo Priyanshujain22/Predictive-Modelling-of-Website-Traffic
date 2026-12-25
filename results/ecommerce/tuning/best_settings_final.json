@@ -1,0 +1,106 @@
+{
+  "ARIMA": {
+    "best_config": {
+      "p": 2,
+      "d": 0,
+      "q": 2
+    },
+    "best_val_RMSE": 168.67516502210648,
+    "winning_stage": "coarse",
+    "coarse_best_val_RMSE": 168.67516502210648,
+    "refined_best_val_RMSE": null
+  },
+  "SARIMA": {
+    "best_config": {
+      "p": 2,
+      "d": 0,
+      "q": 2,
+      "P": 0,
+      "D": 1,
+      "Q": 1,
+      "s": 7
+    },
+    "best_val_RMSE": 156.8633808454938,
+    "winning_stage": "coarse",
+    "coarse_best_val_RMSE": 156.8633808454938,
+    "refined_best_val_RMSE": null
+  },
+  "HoltWinters": {
+    "best_config": {
+      "trend": null,
+      "damped_trend": false,
+      "seasonal": "mul",
+      "seasonal_periods": 7
+    },
+    "best_val_RMSE": 240.1765295861897,
+    "winning_stage": "coarse",
+    "coarse_best_val_RMSE": 240.1765295861897,
+    "refined_best_val_RMSE": null
+  },
+  "Prophet": {
+    "best_config": {
+      "changepoint_prior_scale": 0.5,
+      "seasonality_mode": "additive",
+      "seasonality_prior_scale": 1,
+      "yearly_seasonality": true,
+      "weekly_seasonality": true
+    },
+    "best_val_RMSE": 270.62832082443134,
+    "winning_stage": "coarse",
+    "coarse_best_val_RMSE": 270.62832082443134,
+    "refined_best_val_RMSE": null
+  },
+  "RF": {
+    "best_config": {
+      "max_depth": 10,
+      "max_features": 0.5,
+      "min_samples_leaf": 2,
+      "min_samples_split": 10,
+      "n_estimators": 100
+    },
+    "best_cv_RMSE": 243.17413800340742,
+    "r1_cv_RMSE": 243.17413800340742,
+    "r2_cv_RMSE": 243.18052164572543,
+    "winning_stage": "coarse"
+  },
+  "XGB": {
+    "best_config": {
+      "colsample_bytree": 1.0,
+      "learning_rate": 0.01,
+      "max_depth": 2,
+      "n_estimators": 800,
+      "subsample": 0.8,
+      "tree_method": "exact"
+    },
+    "best_cv_RMSE": 233.07762654622397,
+    "r1_cv_RMSE": 234.83924357096353,
+    "r2_cv_RMSE": 233.07762654622397,
+    "winning_stage": "refined"
+  },
+  "GRU": {
+    "best_config": {
+      "units": 64,
+      "lookback": 7,
+      "learning_rate": 0.001,
+      "epochs": 50,
+      "batch_size": 16
+    },
+    "best_val_RMSE": 166.61456523526522,
+    "winning_stage": "coarse",
+    "coarse_best_val_RMSE": 166.61456523526522,
+    "refined_best_val_RMSE": 168.27156358520853
+  },
+  "LSTM": {
+    "best_config": {
+      "units": 64,
+      "lookback": 14,
+      "learning_rate": 0.01,
+      "epochs": 20,
+      "batch_size": 16
+    },
+    "best_val_RMSE": 165.3843192834243,
+    "winning_stage": "coarse",
+    "coarse_best_val_RMSE": 165.3843192834243,
+    "refined_best_val_RMSE": 168.73458736414625
+  }
+}

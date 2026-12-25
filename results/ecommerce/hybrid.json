@@ -1,0 +1,48 @@
+{
+  "selected_components": {
+    "statistical": "SARIMA",
+    "ml": "XGB",
+    "deep": "LSTM"
+  },
+  "best_single_model_on_val": "XGB",
+  "validation_weighted": {
+    "weights": {
+      "SARIMA": 0.16657049262728066,
+      "XGB": 0.6363634159696077,
+      "LSTM": 0.19706609140311174
+    },
+    "test_metrics": {
+      "MAE": 102.2282011365321,
+      "RMSE": 304.6802614473014,
+      "MAPE": 18.023133804833435,
+      "R2": 0.4459373028576926,
+      "min_actual": 67.0,
+      "n_nonpositive_actual": 0,
+      "robust_n_test": 376,
+      "robust_MAE": 89.24196332309928,
+      "robust_RMSE": 164.26960910346222,
+      "robust_MAPE": 17.834315504780406,
+      "robust_R2": 0.7352159160716842
+    }
+  },
+  "equal_weights": {
+    "weights": {
+      "SARIMA": 0.3333333333333333,
+      "XGB": 0.3333333333333333,
+      "LSTM": 0.3333333333333333
+    },
+    "test_metrics": {
+      "MAE": 107.48624585497608,
+      "RMSE": 325.50706300515714,
+      "MAPE": 19.302307091688366,
+      "R2": 0.36760110022609926,
+      "min_actual": 67.0,
+      "n_nonpositive_actual": 0,
+      "robust_n_test": 376,
+      "robust_MAE": 94.46501816881333,
+      "robust_RMSE": 199.13567982624602,
+      "robust_MAPE": 19.11601631192404,
+      "robust_R2": 0.6108871340043074
+    }
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "selected_components": {
+    "statistical": "HoltWinters",
+    "ml": "XGB",
+    "deep": "LSTM"
+  },
+  "best_single_model_on_val": "HoltWinters",
+  "validation_weighted": {
+    "weights": {
+      "HoltWinters": 0.587814394453167,
+      "XGB": 0.053428483481397615,
+      "LSTM": 0.3587571220654353
+    },
+    "test_metrics": {
+      "MAE": 4166439.7125307885,
+      "RMSE": 6082797.465062962,
+      "MAPE": 2.6483634554110926,
+      "R2": 0.8531470115823636,
+      "min_actual": 131895017.0,
+      "n_nonpositive_actual": 0
+    }
+  },
+  "equal_weights": {
+    "weights": {
+      "HoltWinters": 0.3333333333333333,
+      "XGB": 0.3333333333333333,
+      "LSTM": 0.3333333333333333
+    },
+    "test_metrics": {
+      "MAE": 4180310.316825729,
+      "RMSE": 6036995.840604853,
+      "MAPE": 2.6620879725447075,
+      "R2": 0.8553502026947298,
+      "min_actual": 131895017.0,
+      "n_nonpositive_actual": 0
+    }
+  }
+}

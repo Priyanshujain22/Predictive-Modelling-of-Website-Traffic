@@ -1,0 +1,211 @@
+{
+  "ARIMA": {
+    "p": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "d": [
+      0,
+      1
+    ],
+    "q": [
+      0,
+      1,
+      2
+    ]
+  },
+  "SARIMA": {
+    "p": [
+      0,
+      1,
+      2
+    ],
+    "d": [
+      0,
+      1
+    ],
+    "q": [
+      0,
+      1,
+      2
+    ],
+    "P": [
+      0,
+      1
+    ],
+    "D": [
+      0,
+      1
+    ],
+    "Q": [
+      0,
+      1
+    ],
+    "s": 7,
+    "enforce_stationarity": false,
+    "enforce_invertibility": false
+  },
+  "HoltWinters": [
+    {
+      "trend": "add",
+      "damped_trend": true,
+      "seasonal": "add",
+      "seasonal_periods": 7
+    },
+    {
+      "trend": "add",
+      "damped_trend": true,
+      "seasonal": "mul",
+      "seasonal_periods": 7
+    },
+    {
+      "trend": "add",
+      "damped_trend": false,
+      "seasonal": "add",
+      "seasonal_periods": 7
+    },
+    {
+      "trend": "add",
+      "damped_trend": false,
+      "seasonal": "mul",
+      "seasonal_periods": 7
+    },
+    {
+      "trend": null,
+      "damped_trend": false,
+      "seasonal": "add",
+      "seasonal_periods": 7
+    },
+    {
+      "trend": null,
+      "damped_trend": false,
+      "seasonal": "mul",
+      "seasonal_periods": 7
+    }
+  ],
+  "Prophet": {
+    "changepoint_prior_scale": [
+      0.01,
+      0.05,
+      0.1,
+      0.5
+    ],
+    "seasonality_mode": [
+      "additive",
+      "multiplicative"
+    ],
+    "seasonality_prior_scale": [
+      1,
+      10
+    ],
+    "yearly_seasonality": [
+      false,
+      true
+    ],
+    "train_span_days": 1505
+  },
+  "RF": {
+    "n_estimators": [
+      100,
+      300,
+      500
+    ],
+    "max_depth": [
+      5,
+      10,
+      20,
+      null
+    ],
+    "min_samples_leaf": [
+      1,
+      2,
+      4
+    ],
+    "min_samples_split": [
+      2,
+      10
+    ],
+    "max_features": [
+      1.0,
+      0.5
+    ]
+  },
+  "XGB": {
+    "n_estimators": [
+      100,
+      300,
+      500
+    ],
+    "learning_rate": [
+      0.03,
+      0.05,
+      0.1
+    ],
+    "max_depth": [
+      3,
+      5,
+      7
+    ],
+    "subsample": [
+      0.8,
+      1.0
+    ],
+    "colsample_bytree": [
+      0.8,
+      1.0
+    ],
+    "tree_method": [
+      "exact"
+    ]
+  },
+  "GRU": {
+    "units": [
+      32,
+      64
+    ],
+    "lookback": [
+      7,
+      14,
+      30
+    ],
+    "learning_rate": [
+      0.001,
+      0.01
+    ],
+    "epochs": [
+      20,
+      50
+    ],
+    "batch_size": 16,
+    "seeds": [
+      42,
+      43
+    ]
+  },
+  "LSTM": {
+    "units": [
+      32,
+      64
+    ],
+    "lookback": [
+      7,
+      14,
+      30
+    ],
+    "learning_rate": [
+      0.001,
+      0.01
+    ],
+    "epochs": [
+      20,
+      50
+    ],
+    "batch_size": 16,
+    "seeds": [
+      42,
+      43
+    ]
+  }
+}

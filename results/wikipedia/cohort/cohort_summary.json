@@ -1,0 +1,38 @@
+{
+  "n_complete_pages": 115084,
+  "n_pages_with_nan": 29979,
+  "view_share_pages_with_nan_pct": 10.518370568796165,
+  "missing_days_quantiles": {
+    "0.0": 1.0,
+    "0.25": 44.0,
+    "0.5": 192.0,
+    "0.75": 379.0,
+    "0.9": 533.0,
+    "0.95": 616.0,
+    "1.0": 802.0
+  },
+  "pages_available_min": 124247,
+  "pages_available_max": 144026,
+  "pages_available_mean": 136311.63262764632,
+  "pages_available_per_year": {
+    "2015": 127439.09782608696,
+    "2016": 137002.52732240438,
+    "2017": 141764.9090909091
+  },
+  "daily_corr_A_vs_B": 0.9825523248414751,
+  "mean_pct_level_diff_A_minus_B": 10.346221124669082,
+  "spearman_RMSE": 0.9636363636363635,
+  "spearman_RMSE_p": 7.3209748095299185e-06,
+  "spearman_R2": 0.9636363636363635,
+  "spearman_R2_p": 7.3209748095299185e-06,
+  "series_B_selected_components": {
+    "statistical": "HoltWinters",
+    "ml": "XGB",
+    "deep": "LSTM"
+  },
+  "series_B_hybrid_weights": {
+    "HoltWinters": 0.5909113431291781,
+    "XGB": 0.34314742153779526,
+    "LSTM": 0.06594123533302663
+  }
+}

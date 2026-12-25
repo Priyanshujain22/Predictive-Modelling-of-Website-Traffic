@@ -1,0 +1,8 @@
+config,is_reference,RMSE,MAE,MAPE,R2,seconds,status
+"{""trend"": ""add"", ""damped_trend"": true, ""seasonal"": ""add"", ""seasonal_periods"": 7}",False,602.1088032328413,401.38746392629554,10.389652600624407,0.8258863050096774,6.4838,ok
+"{""trend"": ""add"", ""damped_trend"": true, ""seasonal"": ""mul"", ""seasonal_periods"": 7}",False,513.4787443435387,373.8863462850392,9.20489465777015,0.8733725330789643,6.4835,ok
+"{""trend"": ""add"", ""damped_trend"": false, ""seasonal"": ""add"", ""seasonal_periods"": 7}",False,607.0165349889033,405.8964587819495,10.470199657303485,0.8230363689410276,6.3329,ok
+"{""trend"": ""add"", ""damped_trend"": false, ""seasonal"": ""mul"", ""seasonal_periods"": 7}",False,511.9135342117456,372.75720790917956,9.162007204997574,0.8741433401170968,6.914,ok
+"{""trend"": null, ""damped_trend"": false, ""seasonal"": ""add"", ""seasonal_periods"": 7}",False,602.6780894943244,401.82326250993435,10.395587406609774,0.8255569047665063,0.8129,ok
+"{""trend"": null, ""damped_trend"": false, ""seasonal"": ""mul"", ""seasonal_periods"": 7}",False,512.0791781454408,374.25267972521846,9.19920358934821,0.8740618780587235,0.7942,ok
+"{""trend"": ""add"", ""damped_trend"": false, ""seasonal"": ""add"", ""seasonal_periods"": 7}",True,607.0165349889033,405.8964587819495,10.470199657303485,0.8230363689410276,6.361,ok

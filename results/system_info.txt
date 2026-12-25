@@ -1,0 +1,23 @@
+hostname: DA-PROJECT-08
+cpu_marketing_name: Intel(R) Core(TM) i7-14700
+physical_cores: 20
+logical_threads: 28
+ram_gb: 31.69
+gpu: None (no GPU)
+windows_edition: Microsoft Windows 11 Pro Education
+windows_version: 10.0.26300 (Build 26300)
+python_version: 3.14.6
+packages:
+  pandas: 3.0.3
+  numpy: 2.4.6
+  scipy: 1.18.0
+  matplotlib: 3.11.0
+  seaborn: 0.13.2
+  statsmodels: 0.14.6
+  prophet: 1.6.0
+  cmdstanpy: 2.0.0
+  scikit-learn: 1.9.0
+  xgboost: 3.4.1
+  tensorflow: 2.22.0
+  keras: 3.16.0
+  psutil: 7.2.2

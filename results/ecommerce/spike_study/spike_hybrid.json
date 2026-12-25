@@ -1,0 +1,14 @@
+{
+  "reran_validation": false,
+  "reused_from": "C:\\Users\\Harshit\\Documents\\New folder\\outputs_v3\\ecommerce\\hybrid.json",
+  "selected_components": {
+    "statistical": "SARIMA",
+    "ml": "XGB",
+    "deep": "LSTM"
+  },
+  "weights": {
+    "SARIMA": 0.16657049262728066,
+    "XGB": 0.6363634159696077,
+    "LSTM": 0.19706609140311174
+  }
+}

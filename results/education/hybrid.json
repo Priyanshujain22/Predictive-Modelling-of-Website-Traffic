@@ -1,0 +1,38 @@
+{
+  "selected_components": {
+    "statistical": "SARIMA",
+    "ml": "XGB",
+    "deep": "LSTM"
+  },
+  "best_single_model_on_val": "LSTM",
+  "validation_weighted": {
+    "weights": {
+      "SARIMA": 0.09775835083564102,
+      "XGB": 0.38795210703070176,
+      "LSTM": 0.5142895421336573
+    },
+    "test_metrics": {
+      "MAE": 229.36643531593435,
+      "RMSE": 314.39670198472544,
+      "MAPE": 6.331223615541512,
+      "R2": 0.9294614447196785,
+      "min_actual": 1483.0,
+      "n_nonpositive_actual": 0
+    }
+  },
+  "equal_weights": {
+    "weights": {
+      "SARIMA": 0.3333333333333333,
+      "XGB": 0.3333333333333333,
+      "LSTM": 0.3333333333333333
+    },
+    "test_metrics": {
+      "MAE": 227.49943313531915,
+      "RMSE": 310.78545039033975,
+      "MAPE": 6.319233372298642,
+      "R2": 0.9310725907854646,
+      "min_actual": 1483.0,
+      "n_nonpositive_actual": 0
+    }
+  }
+}
